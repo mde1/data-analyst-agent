@@ -11,10 +11,11 @@ python = ">=3.10,<3.12"
 pandas = "^2.0.0"
 langgraph = "~0.2.0"
 langchain = "~0.3.0"
-langchain-openai = "~0.2.0"
+langchain-openai = ">=0.2.0"
 python-dotenv = "^1.0.0"
-data-cleaning-agent = { path = "../data-cleaning-agent", develop = true }
-eda-workflow = { path = "../eda-workflow", develop = true }
+langgraph-workflow-example = { git = "https://github.com/mde1/simple-data-cleaning-langgraph-workflow.git" }
+data-cleaning-agent = { git = "https://github.com/mde1/data-cleaning-agent.git" }
+eda-workflow = { git = "https://github.com/mde1/eda-workflow.git" }
 
 [build-system]
 requires = ["poetry-core"]
